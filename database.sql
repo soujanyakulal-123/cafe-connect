@@ -1,0 +1,13 @@
+CREATE DATABASE cafe_connect;
+USE cafe_connect;
+CREATE TABLE category (category_id INT AUTO_INCREMENT PRIMARY KEY, category_name VARCHAR(100), category_image VARCHAR(200) DEFAULT '', category_status VARCHAR(10) DEFAULT 'Active', created_on DATE DEFAULT (CURRENT_DATE));
+CREATE TABLE items (item_id INT AUTO_INCREMENT PRIMARY KEY, category_id INT, item_name VARCHAR(100), item_price DECIMAL(8,2), item_description TEXT, item_image VARCHAR(200) DEFAULT '', item_status VARCHAR(10) DEFAULT 'Active', created_on DATE DEFAULT (CURRENT_DATE));
+CREATE TABLE student (student_id INT AUTO_INCREMENT PRIMARY KEY, student_name VARCHAR(100), register_number VARCHAR(30) UNIQUE, student_email VARCHAR(100), student_address VARCHAR(255), student_phone_number VARCHAR(15), balance DECIMAL(10,2) DEFAULT 0, student_image VARCHAR(200) DEFAULT '', student_password VARCHAR(255) DEFAULT '', student_status VARCHAR(10) DEFAULT 'Active', created_on DATE DEFAULT (CURRENT_DATE));
+CREATE TABLE staff (staff_id INT AUTO_INCREMENT PRIMARY KEY, staff_name VARCHAR(100), staff_phone VARCHAR(15), staff_email VARCHAR(100), staff_status VARCHAR(10) DEFAULT 'Active', created_on DATE DEFAULT (CURRENT_DATE));
+CREATE TABLE booking (booking_id INT AUTO_INCREMENT PRIMARY KEY, student_id INT, barcode_number VARCHAR(30), serving_time TIME, status VARCHAR(20) DEFAULT 'Order Placed', booked_on DATE DEFAULT (CURRENT_DATE));
+CREATE TABLE temp (id INT AUTO_INCREMENT PRIMARY KEY, token_number VARCHAR(30), item_id INT, quantity INT, price DECIMAL(8,2));
+CREATE TABLE login_master (user_name VARCHAR(50) PRIMARY KEY, user_password VARCHAR(255), user_type VARCHAR(20));
+INSERT INTO category (category_name,category_image) VALUES ('Beverages','beverages.jpg'),('Snacks','snacks.jpg'),('Meal','meal.jpg'),('Dessert','dessert.jpg'),('Bakery','');
+INSERT INTO items (category_id,item_name,item_price) VALUES (1,'Coffee',20),(1,'Tea',10),(1,'Lemon Tea',30),(2,'Veg Sandwich',150),(2,'French Fries',200),(2,'Nachos',200),(2,'Samosa',14),(2,'Spring Rolls',110),(3,'Veg Thali',180),(3,'Chicken Biryani',200),(3,'Roti with Dal',140),(3,'Paneer Butter Masala',150),(4,'Chocolate Cake',100),(4,'Ice Cream',80),(4,'Donut',50),(5,'Croissant',60),(5,'Muffin',40),(5,'Apple Pie',90);
+UPDATE items SET item_image='lemontea.jpg' WHERE item_name='Lemon Tea';
+INSERT INTO login_master VALUES ('admin', '$2y$12$vSO6ZqzhSOxvb/MJgJouGOEMafEZTJMFvEqGenZk4Nw.C417o8k.m', 'Admin');

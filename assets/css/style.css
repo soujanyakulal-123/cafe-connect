@@ -1,0 +1,8 @@
+body{background:#fff;color:#222;font-family:Cairo,Arial,sans-serif}a{color:inherit;text-decoration:none}
+.nav-link{font-weight:600}.nav-link:hover,.dropdown-header{color:#e9a01b}.badge{background:#f5a623}
+.wide.show{display:flex;gap:16px;padding:12px}@media(max-width:991px){.wide.show{flex-direction:column}}
+.hero{width:100%;height:380px;object-fit:cover;display:block}
+header{height:180px;display:grid;place-items:center;background:url(../images/banner.jpg) center/cover;color:#fff;text-shadow:0 1px 6px #000}
+.item{text-align:center;padding:8px;height:100%}.thumb{aspect-ratio:4/3;background:#f3efe8;margin-bottom:8px}.thumb img,.cat img{width:100%;height:100%;object-fit:cover}
+.cat{display:block;text-align:center;font-weight:700;text-transform:uppercase}.cat img{aspect-ratio:2/1;background:#f3efe8}
+.btn-cafe,.btn-cafe:hover{background:#f5a623;color:#fff;border-radius:30px;padding:6px 24px}

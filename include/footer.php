@@ -1,0 +1,2 @@
+</main><footer class="container py-4 border-top"><div class="row"><div class="col-md-6"><b>Got questions?</b><br>(+91) 0824-2420799</div>
+<div class="col-md-6"><b>Useful links</b><br><a href="index.php">Home</a></div></div></footer></body></html>
